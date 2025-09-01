@@ -18,7 +18,6 @@ export const styles = StyleSheet.create({
     marginRight: 7,
   },
   searchInputStyle: {
-    backgroundColor: '#fff',
     fontSize: 17,
   },
   itemseparator: {
@@ -29,6 +28,7 @@ export const styles = StyleSheet.create({
   },
   searchedOutputContainer: {
     flex: 1,
+    backgroundColor: '#fff',
   },
   bottomSheetInputStyle: {
     fontSize: 15,
@@ -47,7 +47,7 @@ export const styles = StyleSheet.create({
     paddingHorizontal: 18,
     backgroundColor: '#fff',
     paddingVertical: 10,
-    marginTop: 20,
+    paddingTop: 20,
     marginBottom: 12,
   },
   listContainer: {

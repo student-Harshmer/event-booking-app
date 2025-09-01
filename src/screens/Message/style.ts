@@ -20,10 +20,10 @@ export const styles = StyleSheet.create({
   },
   inputFocusedStyle: {
     borderColor: '#e93dce',
+    borderRadius: 40,
   },
   searchInputStyle: {
     paddingLeft: 42,
-    backgroundColor: '#fff',
     fontSize: 16,
     borderWidth: 1.2,
     borderColor: '#fff',
