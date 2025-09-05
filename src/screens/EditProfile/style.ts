@@ -6,7 +6,6 @@ export const styles = StyleSheet.create({
     backgroundColor: '#fff',
   },
   container: {
-    // backgroundColor: '#f00',
     marginTop: 40,
     gap: 20,
   },
@@ -18,9 +17,7 @@ export const styles = StyleSheet.create({
     marginBottom: 10,
     fontWeight: 600,
   },
-  inputStyle: {
-    backgroundColor: '#f0f0f0',
-  },
+  inputStyle: {},
   saveChangesButtonContainer: {
     marginHorizontal: 15,
   }

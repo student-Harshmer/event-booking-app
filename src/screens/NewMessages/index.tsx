@@ -16,9 +16,9 @@ import { Chat } from '../../types/eventCard'
 const NewMessages = () => {
   const navigation = useNavigation<NativeStackNavigationProp<MessageStackParamList, 'NewMessages'>>();
   const [search, setSearch] = useState('');
-  const [isFocused, setIsFocused] = useState(false);
   const { bottom } = useSafeAreaInsets();
   const [debounceSearch, setDebounceSearch] = useState('');
+  const [isFocused, setIsFocused] = useState(false);
   const timeoutRef = useRef<NodeJS.Timeout>(undefined);
 
   useEffect(() => {
@@ -47,14 +47,15 @@ const NewMessages = () => {
         <View style={styles.searchInputContainer}>
           <FontAwesomeIcon icon={faSearch as IconProp} style={styles.searchIcon} />
           <Input
-            onFocus={() => setIsFocused(true)}
-            onBlur={() => setIsFocused(false)}
             returnKeyLabel='return'
             value={search}
             onChange={setSearch}
+            onFocus={() => setIsFocused(true)}
+            onBlur={() => setIsFocused(false)}
+            isFocused={isFocused}
             placeholder='Search'
             placeholderTextColor={'#a0a0a0'}
-            style={[styles.searchInputStyle, isFocused ? styles.focusedInputStyle : undefined]}
+            style={styles.searchInputStyle}
           />
         </View>
 

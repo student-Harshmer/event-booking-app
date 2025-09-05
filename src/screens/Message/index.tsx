@@ -52,10 +52,11 @@ const Message = () => {
             onBlur={() => setIsFocused(false)}
             returnKeyLabel='return'
             value={search}
+            isFocused={isFocused}
             onChange={setSearch}
             placeholder='Search'
             placeholderTextColor={'#a0a0a0'}
-            style={[styles.searchInputStyle, isFocused ? styles.inputFocusedStyle : undefined]}
+            style={styles.searchInputStyle}
           />
         </View>
 

@@ -25,8 +25,6 @@ export const styles = StyleSheet.create({
   searchInputStyle: {
     paddingLeft: 42,
     fontSize: 16,
-    borderWidth: 1.2,
-    borderColor: '#fff',
   },
   chatBox: {
     marginTop: 20,

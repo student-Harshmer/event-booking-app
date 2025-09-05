@@ -13,9 +13,6 @@ export const styles = StyleSheet.create({
   inputStyle: {
     flex: 1,
     height: '100%',
-    // borderWidth: 1,
-    // borderColor: 'red',
-    // paddingHorizontal: 12
   },
   noDisplay: {
     display: 'none',
@@ -29,11 +26,12 @@ export const styles = StyleSheet.create({
     backgroundColor: '#f9f9f9',
     borderRadius: 25,
     paddingHorizontal: 12,
-    gap: 12
+    borderWidth: 1.5,
+    borderColor: '#fff',
+    gap: 12,
   },
-  eyeIconButton: {
-    // position: 'absolute',
-    // right: 12,
-    // top: 50,
-  }
+  focusedInput: {
+    borderColor: '#e93dce',
+  },
+  eyeIconButton: {},
 })

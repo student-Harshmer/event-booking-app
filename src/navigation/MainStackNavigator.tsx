@@ -10,7 +10,7 @@ const Stack = createNativeStackNavigator<MainStackParamList>();
 const MainStackNavigator = () => {
   return (
     <Stack.Navigator
-      initialRouteName='AppStack'
+      initialRouteName='SplashScreen'
     >
       <Stack.Screen
         name='SplashScreen'
