@@ -74,24 +74,32 @@ const Register = () => {
             label='Full Name'
             onChange={setName}
             placeholder='Enter your full name'
+            placeholderTextColor={'#888'}
+            style={styles.textInputStyle}
           />
           <Input
             value={userName}
             label='Username'
             onChange={setUsername}
             placeholder='Enter your username'
+            placeholderTextColor={'#888'}
+            style={styles.textInputStyle}
           />
           <Input
             value={email}
             label='Email or Phone Number'
             onChange={setEmail}
             placeholder='Enter your email'
+            placeholderTextColor={'#888'}
+            style={styles.textInputStyle}
           />
           <Input
             value={password}
             label='Password'
             onChange={setPassword}
             placeholder='Set your password'
+            placeholderTextColor={'#888'}
+            style={styles.textInputStyle}
             secureTextEntry
           />
         </View>

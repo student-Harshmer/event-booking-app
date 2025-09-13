@@ -21,6 +21,9 @@ export const styles = StyleSheet.create({
     fontWeight: 700,
     paddingBottom: 15,
   },
+  textInputStyle: {
+    color: '#000',
+  },
   passwordInputIndicator: {
     fontSize: 17,
     fontWeight: 700,

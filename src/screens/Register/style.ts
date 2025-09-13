@@ -30,6 +30,9 @@ export const styles = StyleSheet.create({
     marginVertical: 6,
     width: '100%',
   },
+  textInputStyle: {
+    color: '#000',
+  },
   facebookContainer: {
     marginVertical: 6,
     width: '100%',

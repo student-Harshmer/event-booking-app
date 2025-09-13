@@ -1,4 +1,3 @@
-/* eslint-disable react-native/no-inline-styles */
 import { View, Text, TouchableOpacity, ScrollView } from 'react-native'
 import React, { useState } from 'react'
 import { styles } from './style';
@@ -61,7 +60,7 @@ const SignIn = () => {
             value={email}
             onChange={(value) => setEmail(value)}
             placeholderTextColor={'#888'}
-            style={{ color: '#000' }}
+            style={styles.textInputStyle}
           />
         </View>
         <View style={styles.passwordContainer}>
@@ -72,7 +71,7 @@ const SignIn = () => {
             secureTextEntry
             onChange={(value) => setPassword(value)}
             placeholderTextColor={'#888'}
-            style={{ color: '#000' }}
+            style={styles.textInputStyle}
           />
         </View>
 
